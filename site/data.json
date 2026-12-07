@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-06",
+  "simulations": 10000,
+  "man_united": 13.6,
+  "teams": [
+    {
+      "name": "Ipswich",
+      "played": 14,
+      "pts": 12,
+      "gd": -10,
+      "relegation_pct": 88.6
+    },
+    {
+      "name": "Crystal Palace",
+      "played": 14,
+      "pts": 8,
+      "gd": -17,
+      "relegation_pct": 75.5
+    },
+    {
+      "name": "Coventry",
+      "played": 14,
+      "pts": 15,
+      "gd": -11,
+      "relegation_pct": 61.8
+    },
+    {
+      "name": "Sunderland",
+      "played": 14,
+      "pts": 12,
+      "gd": -11,
+      "relegation_pct": 28.5
+    },
+    {
+      "name": "Fulham",
+      "played": 14,
+      "pts": 13,
+      "gd": -3,
+      "relegation_pct": 14.5
+    },
+    {
+      "name": "Man United",
+      "played": 14,
+      "pts": 11,
+      "gd": -12,
+      "relegation_pct": 13.6
+    }
+  ]
+}
