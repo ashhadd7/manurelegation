@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ManURelegation: Manchester United’s chance of going down</title>
+<meta name="description" content="A daily statistical estimate of Manchester United’s chance of finishing in the Premier League’s bottom three.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0f3;--ink:#16191d;--mute:#5b636d;--line:#cfd4da;--red:#c8102e;--bar:#9aa3ad;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13171b;--ink:#eceff2;--mute:#9aa3ad;--line:#2b3238;--red:#ff4a63;--bar:#56606b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 56px}
+h1,h2,.big{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;margin:0}
+h1{font-size:1.1rem;font-weight:600;letter-spacing:.02em;color:var(--mute)}
+.big{font-size:clamp(7rem,32vw,13rem);font-weight:800;line-height:.9;color:var(--red);margin:18px 0 8px}
+.big small{font-size:.4em;margin-left:.04em}
+.lead{font-size:1.2rem;max-width:30ch;margin:0 0 6px}
+.meta{color:var(--mute);font-size:.9rem;margin:0}
+h2{font-size:1.6rem;font-weight:800;margin:48px 0 4px}
+.sub{color:var(--mute);font-size:.9rem;margin:0 0 14px}
+.row{display:grid;grid-template-columns:8.5rem 1fr 3.4rem;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .n{font-weight:600}.row .n span{display:block;font-weight:400;color:var(--mute);font-size:.8rem}
+.track{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.fill{height:100%;background:var(--bar)}.row.me .fill{background:var(--red)}
+.row .p{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+p{max-width:62ch}
+.fine{color:var(--mute);font-size:.85rem;margin-top:40px}
+</style>
+</head>
+<body>
+<main>
+  <h1>ManURelegation</h1>
+  <div class="big" id="num" aria-live="polite">–</div>
+  <p class="lead">chance Manchester United finish in the Premier League’s bottom three this season.</p>
+  <p class="meta" id="meta">Loading the latest numbers…</p>
+
+  <h2>The relegation battle</h2>
+  <p class="sub">The six teams most likely to go down, by our model.</p>
+  <div id="table"></div>
+
+  <h2>How it works</h2>
+  <p>Every team has a strength rating built from every Premier League result since 2010. We use those ratings to play out the remaining fixtures 10,000 times, with random scores, and count how often each team ends up in the bottom three.</p>
+  <p>We tested the method by rewinding to the same point in 13 past seasons. It was well calibrated: teams it rated at around 40% went down about 40% of the time. It can’t see injuries, managerial changes or off-pitch turmoil, so treat it as a baseline, not a verdict. Other forecasters, including Opta, publish different numbers.</p>
+  <p class="fine">Updated daily from live results. For entertainment only, not betting advice. An unofficial fan project, not affiliated with Manchester United or the Premier League.</p>
+</main>
+<script>
+fetch("data.json?v=" + Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+  var n = document.getElementById("num");
+  n.textContent = d.man_united.toFixed(0);
+  var s = document.createElement("small"); s.textContent = "%"; n.appendChild(s);
+  var when = new Date(d.updated + "T12:00:00").toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"});
+  document.getElementById("meta").textContent = "Based on results up to " + when + ". Exact figure: " + d.man_united.toFixed(1) + "%.";
+  var t = document.getElementById("table");
+  d.teams.slice(0, 6).forEach(function(x){
+    var row = document.createElement("div"); row.className = "row" + (x.name === "Man United" ? " me" : "");
+    var a = document.createElement("div"); a.className = "n"; a.textContent = x.name;
+    var sm = document.createElement("span"); sm.textContent = x.pts + " pts, GD " + (x.gd > 0 ? "+" : "") + x.gd; a.appendChild(sm);
+    var tr = document.createElement("div"); tr.className = "track";
+    var f = document.createElement("div"); f.className = "fill"; f.style.width = x.relegation_pct + "%"; tr.appendChild(f);
+    var p = document.createElement("div"); p.className = "p"; p.textContent = x.relegation_pct.toFixed(0) + "%";
+    row.appendChild(a); row.appendChild(tr); row.appendChild(p); t.appendChild(row);
+  });
+}).catch(function(){
+  document.getElementById("meta").textContent = "The latest numbers couldn’t be loaded. Please refresh in a minute.";
+});
+</script>
+</body>
+</html>
