@@ -1,90 +1,83 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-19",
  "simulations": 10000,
- "man_united": 18.2,
+ "man_united": 17.8,
  "teams": [
   {
    "name": "Ipswich",
    "played": 15,
    "pts": 12,
    "gd": -13,
-   "relegation_pct": 92.1
+   "relegation_pct": 91.0
   },
   {
    "name": "Coventry",
-   "played": 15,
-   "pts": 15,
+   "played": 16,
+   "pts": 16,
    "gd": -17,
-   "relegation_pct": 69.9
+   "relegation_pct": 64.6
   },
   {
    "name": "Crystal Palace",
    "played": 15,
    "pts": 11,
    "gd": -16,
-   "relegation_pct": 56.9
+   "relegation_pct": 55.1
+  },
+  {
+   "name": "Fulham",
+   "played": 16,
+   "pts": 13,
+   "gd": -8,
+   "relegation_pct": 28.9
   },
   {
    "name": "Sunderland",
    "played": 15,
    "pts": 13,
    "gd": -11,
-   "relegation_pct": 27.7
-  },
-  {
-   "name": "Fulham",
-   "played": 15,
-   "pts": 13,
-   "gd": -5,
-   "relegation_pct": 20.1
+   "relegation_pct": 26.9
   },
   {
    "name": "Man United",
    "played": 15,
    "pts": 11,
    "gd": -13,
-   "relegation_pct": 18.2
+   "relegation_pct": 17.8
   },
   {
    "name": "Nott'm Forest",
    "played": 15,
    "pts": 15,
    "gd": -5,
-   "relegation_pct": 7.1
+   "relegation_pct": 6.8
   },
   {
    "name": "Tottenham",
-   "played": 15,
+   "played": 16,
    "pts": 20,
-   "gd": 1,
-   "relegation_pct": 3.7
+   "gd": 0,
+   "relegation_pct": 5.1
   },
   {
    "name": "Everton",
    "played": 15,
    "pts": 18,
    "gd": -4,
-   "relegation_pct": 3.5
+   "relegation_pct": 3.1
   },
   {
    "name": "Hull",
-   "played": 15,
+   "played": 16,
    "pts": 24,
-   "gd": 7,
-   "relegation_pct": 0.3
+   "gd": 6,
+   "relegation_pct": 0.4
   },
   {
-   "name": "Newcastle",
-   "played": 15,
-   "pts": 22,
-   "gd": 1,
-   "relegation_pct": 0.2
-  },
-  {
-   "name": "Leeds",
-   "played": 15,
-   "pts": 24,
-   "gd": 7,
+   "name": "Bournemouth",
+   "played": 16,
+   "pts": 23,
+   "gd": 0,
    "relegation_pct": 0.1
   },
   {
@@ -102,17 +95,10 @@
    "relegation_pct": 0.0
   },
   {
-   "name": "Bournemouth",
-   "played": 15,
-   "pts": 22,
-   "gd": 0,
-   "relegation_pct": 0.0
-  },
-  {
    "name": "Brentford",
-   "played": 15,
+   "played": 16,
    "pts": 25,
-   "gd": 15,
+   "gd": 12,
    "relegation_pct": 0.0
   },
   {
@@ -130,17 +116,31 @@
    "relegation_pct": 0.0
   },
   {
+   "name": "Leeds",
+   "played": 16,
+   "pts": 27,
+   "gd": 10,
+   "relegation_pct": 0.0
+  },
+  {
    "name": "Liverpool",
-   "played": 15,
-   "pts": 26,
-   "gd": 6,
+   "played": 16,
+   "pts": 29,
+   "gd": 7,
    "relegation_pct": 0.0
   },
   {
    "name": "Man City",
-   "played": 15,
-   "pts": 28,
-   "gd": 10,
+   "played": 16,
+   "pts": 31,
+   "gd": 11,
+   "relegation_pct": 0.0
+  },
+  {
+   "name": "Newcastle",
+   "played": 16,
+   "pts": 25,
+   "gd": 4,
    "relegation_pct": 0.0
   }
  ]
