@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "simulations": 10000,
- "man_united": 17.8,
+ "man_united": 20.1,
  "teams": [
   {
    "name": "Ipswich",
-   "played": 15,
+   "played": 16,
    "pts": 12,
-   "gd": -13,
-   "relegation_pct": 91.0
+   "gd": -17,
+   "relegation_pct": 92.9
   },
   {
    "name": "Coventry",
    "played": 16,
    "pts": 16,
    "gd": -17,
-   "relegation_pct": 64.6
+   "relegation_pct": 62.2
   },
   {
    "name": "Crystal Palace",
-   "played": 15,
-   "pts": 11,
+   "played": 16,
+   "pts": 12,
    "gd": -16,
-   "relegation_pct": 55.1
+   "relegation_pct": 54.2
+  },
+  {
+   "name": "Sunderland",
+   "played": 16,
+   "pts": 14,
+   "gd": -11,
+   "relegation_pct": 29.3
   },
   {
    "name": "Fulham",
    "played": 16,
    "pts": 13,
    "gd": -8,
-   "relegation_pct": 28.9
-  },
-  {
-   "name": "Sunderland",
-   "played": 15,
-   "pts": 13,
-   "gd": -11,
-   "relegation_pct": 26.9
+   "relegation_pct": 28.5
   },
   {
    "name": "Man United",
-   "played": 15,
+   "played": 16,
    "pts": 11,
-   "gd": -13,
-   "relegation_pct": 17.8
+   "gd": -14,
+   "relegation_pct": 20.1
   },
   {
-   "name": "Nott'm Forest",
-   "played": 15,
-   "pts": 15,
+   "name": "Everton",
+   "played": 16,
+   "pts": 18,
    "gd": -5,
-   "relegation_pct": 6.8
+   "relegation_pct": 5.2
   },
   {
    "name": "Tottenham",
    "played": 16,
    "pts": 20,
    "gd": 0,
-   "relegation_pct": 5.1
+   "relegation_pct": 4.1
   },
   {
-   "name": "Everton",
-   "played": 15,
+   "name": "Nott'm Forest",
+   "played": 16,
    "pts": 18,
    "gd": -4,
    "relegation_pct": 3.1
@@ -71,7 +71,7 @@
    "played": 16,
    "pts": 24,
    "gd": 6,
-   "relegation_pct": 0.4
+   "relegation_pct": 0.3
   },
   {
    "name": "Bournemouth",
@@ -82,9 +82,9 @@
   },
   {
    "name": "Arsenal",
-   "played": 15,
-   "pts": 34,
-   "gd": 13,
+   "played": 16,
+   "pts": 37,
+   "gd": 14,
    "relegation_pct": 0.0
   },
   {
@@ -103,9 +103,9 @@
   },
   {
    "name": "Brighton",
-   "played": 15,
-   "pts": 27,
-   "gd": 17,
+   "played": 16,
+   "pts": 30,
+   "gd": 21,
    "relegation_pct": 0.0
   },
   {
