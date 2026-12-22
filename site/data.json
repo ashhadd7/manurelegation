@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "simulations": 10000,
- "man_united": 20.1,
+ "man_united": 19.1,
  "teams": [
   {
    "name": "Ipswich",
@@ -22,49 +22,49 @@
    "played": 16,
    "pts": 12,
    "gd": -16,
-   "relegation_pct": 54.2
+   "relegation_pct": 53.6
   },
   {
    "name": "Sunderland",
    "played": 16,
    "pts": 14,
    "gd": -11,
-   "relegation_pct": 29.3
+   "relegation_pct": 29.9
   },
   {
    "name": "Fulham",
    "played": 16,
    "pts": 13,
    "gd": -8,
-   "relegation_pct": 28.5
+   "relegation_pct": 28.3
   },
   {
    "name": "Man United",
    "played": 16,
    "pts": 11,
    "gd": -14,
-   "relegation_pct": 20.1
+   "relegation_pct": 19.1
   },
   {
    "name": "Everton",
    "played": 16,
    "pts": 18,
    "gd": -5,
-   "relegation_pct": 5.2
+   "relegation_pct": 5.6
   },
   {
    "name": "Tottenham",
    "played": 16,
    "pts": 20,
    "gd": 0,
-   "relegation_pct": 4.1
+   "relegation_pct": 4.6
   },
   {
    "name": "Nott'm Forest",
    "played": 16,
    "pts": 18,
    "gd": -4,
-   "relegation_pct": 3.1
+   "relegation_pct": 3.3
   },
   {
    "name": "Hull",
@@ -81,6 +81,13 @@
    "relegation_pct": 0.1
   },
   {
+   "name": "Chelsea",
+   "played": 16,
+   "pts": 23,
+   "gd": 1,
+   "relegation_pct": 0.1
+  },
+  {
    "name": "Arsenal",
    "played": 16,
    "pts": 37,
@@ -89,9 +96,9 @@
   },
   {
    "name": "Aston Villa",
-   "played": 15,
-   "pts": 22,
-   "gd": 4,
+   "played": 16,
+   "pts": 25,
+   "gd": 6,
    "relegation_pct": 0.0
   },
   {
@@ -106,13 +113,6 @@
    "played": 16,
    "pts": 30,
    "gd": 21,
-   "relegation_pct": 0.0
-  },
-  {
-   "name": "Chelsea",
-   "played": 15,
-   "pts": 23,
-   "gd": 3,
    "relegation_pct": 0.0
   },
   {
