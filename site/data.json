@@ -1,83 +1,90 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-26",
  "simulations": 10000,
- "man_united": 12.1,
+ "man_united": 20.1,
  "teams": [
   {
    "name": "Ipswich",
    "played": 17,
    "pts": 13,
    "gd": -17,
-   "relegation_pct": 92.6
+   "relegation_pct": 92.2
   },
   {
    "name": "Coventry",
-   "played": 17,
+   "played": 16,
    "pts": 16,
-   "gd": -19,
-   "relegation_pct": 73.2
+   "gd": -17,
+   "relegation_pct": 61.3
   },
   {
    "name": "Crystal Palace",
-   "played": 17,
-   "pts": 13,
+   "played": 16,
+   "pts": 12,
    "gd": -16,
-   "relegation_pct": 47.8
+   "relegation_pct": 53.3
   },
   {
    "name": "Fulham",
    "played": 17,
    "pts": 13,
    "gd": -12,
-   "relegation_pct": 42.2
+   "relegation_pct": 42.3
+  },
+  {
+   "name": "Man United",
+   "played": 16,
+   "pts": 11,
+   "gd": -14,
+   "relegation_pct": 20.1
   },
   {
    "name": "Sunderland",
    "played": 17,
    "pts": 17,
    "gd": -9,
-   "relegation_pct": 13.7
-  },
-  {
-   "name": "Man United",
-   "played": 17,
-   "pts": 14,
-   "gd": -12,
-   "relegation_pct": 12.1
+   "relegation_pct": 13.8
   },
   {
    "name": "Everton",
    "played": 17,
    "pts": 18,
    "gd": -7,
-   "relegation_pct": 10.9
+   "relegation_pct": 11.3
   },
   {
    "name": "Nott'm Forest",
-   "played": 17,
+   "played": 16,
    "pts": 18,
-   "gd": -6,
-   "relegation_pct": 5.3
+   "gd": -4,
+   "relegation_pct": 3.2
   },
   {
    "name": "Tottenham",
    "played": 17,
    "pts": 23,
    "gd": 1,
-   "relegation_pct": 1.6
+   "relegation_pct": 2.0
   },
   {
    "name": "Hull",
    "played": 17,
    "pts": 25,
    "gd": 6,
-   "relegation_pct": 0.4
+   "relegation_pct": 0.2
   },
   {
    "name": "Bournemouth",
    "played": 17,
    "pts": 23,
    "gd": -1,
+   "relegation_pct": 0.1
+  },
+  {
+   "name": "Chelsea",
+   "played": 16,
+   "pts": 23,
+   "gd": 1,
    "relegation_pct": 0.1
   },
   {
@@ -89,8 +96,8 @@
   },
   {
    "name": "Arsenal",
-   "played": 17,
-   "pts": 38,
+   "played": 16,
+   "pts": 37,
    "gd": 14,
    "relegation_pct": 0.0
   },
@@ -113,13 +120,6 @@
    "played": 17,
    "pts": 33,
    "gd": 25,
-   "relegation_pct": 0.0
-  },
-  {
-   "name": "Chelsea",
-   "played": 17,
-   "pts": 26,
-   "gd": 3,
    "relegation_pct": 0.0
   },
   {
