@@ -1,111 +1,111 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "simulations": 10000,
- "man_united": 11.4,
+ "man_united": 4.7,
  "teams": [
   {
    "name": "Ipswich",
-   "played": 17,
+   "played": 18,
    "pts": 13,
-   "gd": -17,
-   "relegation_pct": 92.7
+   "gd": -21,
+   "relegation_pct": 94.9
   },
   {
    "name": "Coventry",
-   "played": 17,
+   "played": 18,
    "pts": 16,
-   "gd": -19,
-   "relegation_pct": 73.2
+   "gd": -21,
+   "relegation_pct": 76.9
   },
   {
    "name": "Crystal Palace",
-   "played": 17,
+   "played": 18,
    "pts": 13,
-   "gd": -16,
-   "relegation_pct": 47.8
+   "gd": -18,
+   "relegation_pct": 54.8
   },
   {
    "name": "Fulham",
-   "played": 17,
+   "played": 18,
    "pts": 13,
-   "gd": -12,
-   "relegation_pct": 43.0
+   "gd": -13,
+   "relegation_pct": 41.7
   },
   {
    "name": "Sunderland",
-   "played": 17,
+   "played": 18,
    "pts": 17,
-   "gd": -9,
-   "relegation_pct": 14.1
-  },
-  {
-   "name": "Man United",
-   "played": 17,
-   "pts": 14,
-   "gd": -12,
-   "relegation_pct": 11.4
+   "gd": -11,
+   "relegation_pct": 14.9
   },
   {
    "name": "Everton",
    "played": 18,
    "pts": 19,
    "gd": -7,
-   "relegation_pct": 9.3
+   "relegation_pct": 7.1
+  },
+  {
+   "name": "Man United",
+   "played": 18,
+   "pts": 17,
+   "gd": -10,
+   "relegation_pct": 4.7
   },
   {
    "name": "Nott'm Forest",
-   "played": 17,
-   "pts": 18,
+   "played": 18,
+   "pts": 19,
    "gd": -6,
-   "relegation_pct": 5.8
+   "relegation_pct": 3.4
   },
   {
    "name": "Tottenham",
    "played": 18,
    "pts": 24,
    "gd": 1,
-   "relegation_pct": 1.7
+   "relegation_pct": 1.1
   },
   {
    "name": "Hull",
    "played": 18,
    "pts": 25,
    "gd": 1,
-   "relegation_pct": 0.7
-  },
-  {
-   "name": "Bournemouth",
-   "played": 17,
-   "pts": 23,
-   "gd": -1,
-   "relegation_pct": 0.2
+   "relegation_pct": 0.5
   },
   {
    "name": "Newcastle",
-   "played": 17,
-   "pts": 25,
+   "played": 18,
+   "pts": 26,
    "gd": 3,
    "relegation_pct": 0.1
   },
   {
    "name": "Arsenal",
-   "played": 17,
-   "pts": 38,
-   "gd": 14,
+   "played": 18,
+   "pts": 41,
+   "gd": 15,
    "relegation_pct": 0.0
   },
   {
    "name": "Aston Villa",
-   "played": 17,
+   "played": 18,
    "pts": 28,
-   "gd": 8,
+   "gd": 5,
+   "relegation_pct": 0.0
+  },
+  {
+   "name": "Bournemouth",
+   "played": 18,
+   "pts": 26,
+   "gd": 1,
    "relegation_pct": 0.0
   },
   {
    "name": "Brentford",
-   "played": 17,
-   "pts": 26,
-   "gd": 12,
+   "played": 18,
+   "pts": 29,
+   "gd": 14,
    "relegation_pct": 0.0
   },
   {
@@ -117,9 +117,9 @@
   },
   {
    "name": "Chelsea",
-   "played": 17,
-   "pts": 26,
-   "gd": 3,
+   "played": 18,
+   "pts": 29,
+   "gd": 7,
    "relegation_pct": 0.0
   },
   {
@@ -131,9 +131,9 @@
   },
   {
    "name": "Liverpool",
-   "played": 17,
-   "pts": 30,
-   "gd": 7,
+   "played": 18,
+   "pts": 33,
+   "gd": 10,
    "relegation_pct": 0.0
   },
   {
