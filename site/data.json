@@ -1,84 +1,77 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "simulations": 10000,
- "man_united": 4.7,
+ "man_united": 4.8,
  "teams": [
   {
    "name": "Ipswich",
    "played": 18,
    "pts": 13,
    "gd": -21,
-   "relegation_pct": 94.9
+   "relegation_pct": 94.0
   },
   {
    "name": "Coventry",
    "played": 18,
    "pts": 16,
    "gd": -21,
-   "relegation_pct": 76.9
+   "relegation_pct": 76.7
   },
   {
    "name": "Crystal Palace",
    "played": 18,
    "pts": 13,
    "gd": -18,
-   "relegation_pct": 54.8
+   "relegation_pct": 54.5
   },
   {
    "name": "Fulham",
    "played": 18,
    "pts": 13,
    "gd": -13,
-   "relegation_pct": 41.7
+   "relegation_pct": 40.4
   },
   {
    "name": "Sunderland",
    "played": 18,
    "pts": 17,
    "gd": -11,
-   "relegation_pct": 14.9
+   "relegation_pct": 15.1
   },
   {
    "name": "Everton",
-   "played": 18,
+   "played": 19,
    "pts": 19,
-   "gd": -7,
-   "relegation_pct": 7.1
+   "gd": -9,
+   "relegation_pct": 10.0
   },
   {
    "name": "Man United",
    "played": 18,
    "pts": 17,
    "gd": -10,
-   "relegation_pct": 4.7
+   "relegation_pct": 4.8
   },
   {
    "name": "Nott'm Forest",
    "played": 18,
    "pts": 19,
    "gd": -6,
-   "relegation_pct": 3.4
+   "relegation_pct": 3.0
   },
   {
    "name": "Tottenham",
    "played": 18,
    "pts": 24,
    "gd": 1,
-   "relegation_pct": 1.1
+   "relegation_pct": 0.9
   },
   {
    "name": "Hull",
    "played": 18,
    "pts": 25,
    "gd": 1,
-   "relegation_pct": 0.5
-  },
-  {
-   "name": "Newcastle",
-   "played": 18,
-   "pts": 26,
-   "gd": 3,
-   "relegation_pct": 0.1
+   "relegation_pct": 0.6
   },
   {
    "name": "Arsenal",
@@ -124,9 +117,9 @@
   },
   {
    "name": "Leeds",
-   "played": 18,
-   "pts": 30,
-   "gd": 13,
+   "played": 19,
+   "pts": 33,
+   "gd": 15,
    "relegation_pct": 0.0
   },
   {
@@ -141,6 +134,13 @@
    "played": 18,
    "pts": 35,
    "gd": 12,
+   "relegation_pct": 0.0
+  },
+  {
+   "name": "Newcastle",
+   "played": 18,
+   "pts": 26,
+   "gd": 3,
    "relegation_pct": 0.0
   }
  ]
